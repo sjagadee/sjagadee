@@ -8,7 +8,7 @@ This GitHub is where I build things to learn and to try out architecture ideas: 
  
 ---
  
-## 🏗️ What I Build
+## What I Build
  
 - **Event-driven data platforms**: real-time pipelines that process millions of records a day and normalize HL7v2, CCDA, X12 EDI and CSV into FHIR R4
 - **GenAI & agentic systems**: multi-agent orchestration with LangGraph, RAG pipelines, and Amazon Bedrock AgentCore designs with guardrails for sensitive data
@@ -17,7 +17,7 @@ This GitHub is where I build things to learn and to try out architecture ideas: 
  
 ---
  
-## 📂 Featured Projects
+## Featured Projects
  
 | Project | What it shows | Stack |
 |---|---|---|
@@ -27,7 +27,7 @@ This GitHub is where I build things to learn and to try out architecture ideas: 
  
 ---
  
-## 🧰 Tech Stack
+## Tech Stack
  
 ```text
 AWS:            Lambda, API Gateway, DynamoDB, S3, EC2, HealthLake, Bedrock, AgentCore, Lex, IAM, CloudWatch
@@ -42,11 +42,11 @@ Healthcare:     FHIR R4, HL7v2, CCDA, X12 EDI
  
 ---
  
-## 🔭 Currently
+## Currently
  
-- 🏗️ Working toward **AWS Solutions Architect – Professional**
-- ☁️ Building hands-on **AWS migration** and **Kubernetes (EKS)** projects
-- 🤖 Designing **agentic AI** architectures on Amazon Bedrock AgentCore
+- Working toward **AWS Solutions Architect – Professional**
+- Building hands-on **AWS migration** and **Kubernetes (EKS)** projects
+- Designing **agentic AI** architectures on Amazon Bedrock AgentCore
  
 
 ## Connect With Me
