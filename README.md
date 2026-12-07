@@ -1,58 +1,53 @@
 # Hi there, I'm Srinivas (Srini) Jagadeesh
-
-## About Me
-
-I'm a **Lead Software Developer** with 10+ years of experience specializing in **healthcare interoperability** and **AI/ML engineering**. I'm passionate about bridging the gap between healthcare technology and artificial intelligence to create innovative solutions that improve patient care and data accessibility.
-
-Currently working at iNetFrame Technologies, where I architect healthcare data exchange solutions and build intelligent systems powered by AI.
-
-## What I'm Working On
-
-- Building **conversational AI chatbots** and **RAG applications** with LangChain and LangGraph
-- Developing **agentic AI architectures** for healthcare applications
-- Implementing **FHIR R4** resource extraction systems and data transformation workflows
-- Creating **machine learning models** for classification tasks with real-world healthcare data
-
-## Core Expertise
-
-### Healthcare Interoperability
-- **FHIR R4** | **HL7v2** | **EDI** | **CCDA**
-- Healthcare Terminology Servers
-- Clinical Data Transformation
-- Healthcare Data Standards & Compliance
-
-### AI/ML Engineering
-- **LangChain** & **LangGraph** for orchestration
-- **RAG Applications** with Vector Stores
-- Conversational AI & Chatbots
-- Classical ML (Random Forest, XGBoost, Decision Trees)
-- Deep Learning & Neural Networks
-- Imbalanced Dataset Handling (SMOTE)
-
-### Full-Stack Development
-- **Backend:** Node.js, Java, Python
-- **Frontend:** JavaScript, TypeScript
-- **Databases:** MongoDB, PostgreSQL, Vector Databases
-- **Cloud:** AWS, Azure
-- **Architecture:** Microservices, Docker, Apache NiFi
-
-## Technical Stack
-
+ 
+**Solutions Architect | AWS & Azure | Kubernetes · Serverless · GenAI**
+ 
+I design cloud and GenAI architectures that turn messy, complex problems into scalable, production-ready systems. I have 12 years of software experience, and for the past few years I've been working as an architect at iNetFrame Technologies, designing healthcare data and AI platforms for health plans and providers.
+ 
+This GitHub is where I build things to learn and to try out architecture ideas: serverless patterns, event-driven pipelines, agentic AI, and AWS reference designs.
+ 
+---
+ 
+## 🏗️ What I Build
+ 
+- **Event-driven data platforms**: real-time pipelines that process millions of records a day and normalize HL7v2, CCDA, X12 EDI and CSV into FHIR R4
+- **GenAI & agentic systems**: multi-agent orchestration with LangGraph, RAG pipelines, and Amazon Bedrock AgentCore designs with guardrails for sensitive data
+- **Serverless & Kubernetes workloads**: Lambda, API Gateway and DynamoDB on AWS, and event-driven autoscaling on AKS with KEDA
+- **AI-accelerated tooling**: an LLM-powered FHIR mapping tool that cut client mapping work from about two months to two weeks
+ 
+---
+ 
+## 📂 Featured Projects
+ 
+| Project | What it shows | Stack |
+|---|---|---|
+| [**power-load-lambda**](#) | Serverless CRUD microservice tuned for cost and performance with Lambda Power Tuning and load testing | API Gateway · Lambda · DynamoDB · Postman |
+| [**HealthChain**](#) | Multi-agent FHIR interoperability pipeline with RAG-based template retrieval and dependency-ordered processing | LangGraph · Python · FHIR R4 · Jinja2 |
+| [**Healthcare Symptom Agent**](#) | AWS reference architecture for a member-facing AI agent with memory, RAG, EHR tools and PHI guardrails | Bedrock · AgentCore · Strands Agents |
+ 
+---
+ 
+## 🧰 Tech Stack
+ 
 ```text
-Languages:        Node.js, Python, Java, JavaScript, TypeScript
-AI/ML:            LangChain, LangGraph, Scikit-learn, XGBoost, TensorFlow
-Healthcare:       FHIR R4, HL7v2, CCDA, EDI
-Databases:        MongoDB, PostgreSQL, Vector DBs
-Cloud & DevOps:   AWS, Azure, Docker, Microservices
-Tools:            Git, REST APIs, Azure Functions, Streamlit, Gradio
+AWS:            Lambda, API Gateway, DynamoDB, S3, EC2, HealthLake, Bedrock, AgentCore, Lex, IAM, CloudWatch
+Azure:          AKS, Azure Health Data Services (FHIR), Functions, Blob Storage, Event Grid
+Containers:     Kubernetes (AKS), KEDA, Docker
+GenAI & AI:     Claude & GPT APIs, LangChain, LangGraph, RAG, vector databases, agentic systems
+Architecture:   Serverless, event-driven, microservices, APIs & data integration
+Languages:      Python, Node.js, Java, TypeScript
+Data:           PostgreSQL, MongoDB, DynamoDB
+Healthcare:     FHIR R4, HL7v2, CCDA, X12 EDI
 ```
-
-## Current Focus
-
-- 🤖 Transitioning deeper into **GenAI** and **Agentic AI** roles
-- 📚 Mastering **LangGraph** workflow execution and state management
-- 🏥 Innovating at the intersection of **healthcare** and **AI**
-- 🔬 Exploring advanced **RAG architectures** and **guardrail implementations**
+ 
+---
+ 
+## 🔭 Currently
+ 
+- 🏗️ Working toward **AWS Solutions Architect – Professional**
+- ☁️ Building hands-on **AWS migration** and **Kubernetes (EKS)** projects
+- 🤖 Designing **agentic AI** architectures on Amazon Bedrock AgentCore
+ 
 
 ## Connect With Me
 
