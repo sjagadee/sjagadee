@@ -66,3 +66,7 @@ Illinois Institute of Technology, Chicago
 ## GitHub Stats
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sjagadee&include_all_commits=true&theme=tokyonight)
+
+## Languages Used
+
+![Languages Used](https://github-stats-extended.vercel.app/api/top-langs?username=sjagadee&layout=compact&langs_count=6&theme=tokyonight)
